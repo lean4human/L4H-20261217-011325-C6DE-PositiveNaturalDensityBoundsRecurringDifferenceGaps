@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011325-C6DE-PositiveNaturalDensityBoundsRecurringDifferenceGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "dc48dddfa26dc1f97566e787c3a5ae1f527f50dc42b97b9944c5b3d3ace9864b",
+      "source": {
+        "revision": "38f30cc3588a42e10d1348680a1c46e56bac0a77",
+        "path": "README.md",
+        "sha256": "02ae04a81efd35fd2368674b190bae2b17f90808957200039cb46b95d47d0e1e",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 50, third paragraph, sentence beginning “Very recently, Prikry, Tijdeman, Stewart, and others”",
+        "prior_credit": "Erdős and Graham report the bounded-gap result and credit Prikry, Tijdeman, Stewart and others. Stewart’s survey presents Ruzsa’s stronger translate-covering result in Theorem 2."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $A\\subseteq\\mathbb{N}$ has positive natural density, then $D(A)$ has bounded gaps.",
+          "title": "Positive natural density gives bounded gaps between recurring differences",
+          "value": "Formalizes the stated sufficient condition using an existing positive asymptotic limit and infinitely many representations of each difference."
+        },
+        "zh": {
+          "statement": "若 $A\\subseteq\\mathbb{N}$ 具有正自然密度，则 $D(A)$ 的间隔有界。",
+          "title": "正自然密度保证反复出现的差值间隔有界",
+          "value": "将原书陈述的充分条件固定为存在正的渐近密度极限，并用无穷多个表示定义差集。"
+        }
+      }
+    }
+  }
 }
